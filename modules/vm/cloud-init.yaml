@@ -1,0 +1,15 @@
+#cloud-config
+package_update: true
+packages:
+  - nginx
+write_files:
+  - path: /var/www/html/index.html
+    content: |
+      <html><head><title>Terraform Azure 3‑Tier</title></head>
+      <body style="font-family:sans-serif">
+      <h1>It works! 🚀</h1>
+      <p>Deployed by Terraform on Azure.</p>
+      </body></html>
+runcmd:
+  - systemctl enable nginx
+  - systemctl restart nginx

@@ -1,0 +1,7 @@
+project_name        = "tf3tier-dev"
+location            = "westeurope"
+resource_group_name = "rg-tf3tier-dev"
+admin_username      = "azureuser"
+ssh_public_key      = "ssh-rsa AAAAB3..."
+db_admin_user       = "pgadmin"
+db_admin_password   = "ChangeMe123!"
